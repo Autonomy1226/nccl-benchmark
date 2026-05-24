@@ -1,0 +1,20 @@
+{
+  "gpus": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 5060",
+      "pci_bus_id": "0001",
+      "memory_gb": 8.0
+    }
+  ],
+  "links": [
+    {
+      "src": "gpu0",
+      "dst": "cpu0",
+      "type": "PCIe",
+      "bw_gbps": 0.0
+    }
+  ],
+  "nvlink_enabled": false,
+  "estimated_pcie_gbps": 504.0
+}
